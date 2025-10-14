@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="1_Sequential_Orchestration/1_Sequential_Orchestration.csproj" Id="b9806b09-20f6-4e6c-ad8c-4a288123b48a" />
+  <Project Path="2_Concurrent_Orchestration/2_Concurrent_Orchestration.csproj" Id="c990b901-fb3a-4a58-805d-34c59de766a2" />
+  <Project Path="3_Group_Chat_Orchestration/3_Group_Chat_Orchestration.csproj" Id="8731155d-a96c-4816-aa7e-0af362512849" />
+  <Project Path="4_Handoff_Orchestration/4_Handoff_Orchestration.csproj" Id="95739d7e-17ae-4f1c-ae52-8d74416956c4" />
+  <Project Path="5_Magentic_Orchestration/5_Magentic_Orchestration.csproj" Id="f463b4df-80e2-4c33-875e-e6377fb8972c" />
+</Solution>
